@@ -32,3 +32,13 @@ load https://raw.githubusercontent.com/Walnosimaj/frab-wt-boltz2/main/FraB_WT_ap
 ```
 
 Boltz-2 is MIT-licensed; the input is the public UniProt V7IWJ0 sequence.
+
+## Docked complex — Matcha rank 1 (consensus pose)
+
+- `frab_6pfasp_complex_wt_rank1.pdb` — 6-phosphofructose-aspartate docked into the WT dimer by Matcha on Tamarind Bio (job `8f3dd5a8-24e9-47ad-8850-9dce95327fb6`, 4 Dec 2026; 60 poses, blind docking). Composite score −14.91 (best of all Matcha arms); dual contact Glu214(A) 2.88 Å + His230(B) 3.21 Å; PandaMap 22 interactions across 13 residues, score −6.02. Ligand is HETATM F6A, chain L. Tail contacts: Arg317(A) ionic 3.63 Å, Trp321(A) alkyl-π; Tyr325 does not contact the ligand.
+
+Load it in PyMOL-WASM:
+
+```
+load https://raw.githubusercontent.com/Walnosimaj/frab-wt-boltz2/main/frab_6pfasp_complex_wt_rank1.pdb
+```
